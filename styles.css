@@ -10,3 +10,26 @@ body {
     font-family: Arial;
     background-color: rgb(57, 178, 178);
 }
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    /*alineacion en torno al main axis*/
+    justify-content: flex-start;
+    /*alineacion en torno al cross axis*/
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    border: black solid 3px;
+}
+
+
+.flex-item {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(220, 83, 83);
+    border: black dashed 2px;
+    margin: 10px;
+}
